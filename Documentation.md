@@ -2,6 +2,7 @@
 
 For the code please read the REAME.md
 
+Please pull Docker image
 Docker URL
 `$ docker pull milodurian/shipping-rate-api:latest`
 
